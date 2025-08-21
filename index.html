@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pro Maze Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <span>Maze Quest</span>
+    </div>
+    <div class="score-pill" aria-live="polite" aria-atomic="true">
+      Score: <strong id="score">0</strong>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="panel-header">
+        <div class="controls">
+          <button id="btnRestart" class="btn primary">Restart</button>
+          <div class="field">
+            <label for="sizeSelect">Size</label>
+            <select id="sizeSelect" class="select">
+              <option value="small">Small</option>
+              <option value="medium" selected>Medium</option>
+              <option value="large">Large</option>
+            </select>
+          </div>
+          <div class="hint">Use ↑ ↓ ← → / WASD • Collect coins • Avoid Angry Bird</div>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="mazeCanvas"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <div id="win" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="winTitle">
+    <div class="modal-card">
+      <h2 id="winTitle">🎉 You Escaped!</h2>
+      <p id="winSubtitle">Final Score: <strong id="finalScore">0</strong></p>
+      <div class="modal-actions">
+        <button id="btnPlayAgain" class="btn primary">Play Again</button>
+        <button id="btnClose" class="btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="app-footer">
+    <span>Maze Games</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
